@@ -8,6 +8,8 @@
 
 - [VEX VR](vex-vr.md) : (These works contain projects that I have completed across units.)
 
+- [Robo Rally](robo-rally.md) : (These works contain projects that I have completed across units.)
+
 
 ## About Me
 
