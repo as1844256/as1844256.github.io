@@ -80,6 +80,9 @@ Our robot did not perform the way I expected. What I expected to happen was our 
 : What I would do differently as a teammate next time would be to communicate more and not too late. Not communicating had half of the team not working as well at first. When I started communicating more later on, our team was working faster.
 
 ## Robot Results
+<img width="2048" height="843" alt="canvas (3)" src="https://github.com/user-attachments/assets/8fb52c12-09a2-44b9-a45b-115e91a7d420" />
+(Sketch of real life image)
+: This real life screenshot shows our teams robot winning against the other team. The track was made as a donut, going around the table and looping around the other circle before going past the line and finishing a lap. Our team won 3/0 with our robot being in the lead many times.
 
 
 
